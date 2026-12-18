@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites time="2.292">
-<testsuite name="tests.bats" tests="6" failures="0" errors="0" skipped="0" time="2.292" timestamp="2026-12-14T03:25:26" hostname="ip-10-0-133-83">
-    <testcase classname="tests.bats" name="read int64 - v2" time="0.403" />
-    <testcase classname="tests.bats" name="read int32 - v2" time="0.387" />
-    <testcase classname="tests.bats" name="read int32 - v3" time="0.369" />
-    <testcase classname="tests.bats" name="read float64 - v2" time="0.388" />
-    <testcase classname="tests.bats" name="read float32 - v2" time="0.389" />
-    <testcase classname="tests.bats" name="read bool - v2" time="0.356" />
+<testsuites time="3.372">
+<testsuite name="tests.bats" tests="6" failures="0" errors="0" skipped="0" time="3.372" timestamp="2026-12-17T18:13:39" hostname="runnervmee2he">
+    <testcase classname="tests.bats" name="read int64 - v2" time="0.650" />
+    <testcase classname="tests.bats" name="read int32 - v2" time="0.533" />
+    <testcase classname="tests.bats" name="read int32 - v3" time="0.551" />
+    <testcase classname="tests.bats" name="read float64 - v2" time="0.547" />
+    <testcase classname="tests.bats" name="read float32 - v2" time="0.537" />
+    <testcase classname="tests.bats" name="read bool - v2" time="0.554" />
 
 </testsuite>
 </testsuites>
